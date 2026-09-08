@@ -8,6 +8,7 @@ def show_menu():
   print("\n--- EXPENSE TRACKER MENU ---")
   print("1. Add an Expense")
   print("2. View All Expenses")
+  print("3. Add All Expenses")
   print("4. Exit Program")
 
 # Start and infinite loop that keeps running until the user chooses to exit
